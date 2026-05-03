@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# OpenClaw runtime / state — not for version control
+.openclaw/
+state/
+
+# Editor / OS junk
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Logs / temp
+*.log
+tmp/

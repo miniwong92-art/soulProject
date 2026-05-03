@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "updatedAt": "2026-05-03T09:20:49.252Z",
+  "entries": {
+    "memory:memory/2026-04-28.md:1:30": {
+      "key": "memory:memory/2026-04-28.md:1:30",
+      "path": "memory/2026-04-28.md",
+      "startLine": 1,
+      "endLine": 30,
+      "source": "memory",
+      "snippet": "# 2026-04-28 (Tue) ## First contact with Ivan 🐭 Around 00:16 GMT+8 — Ivan booted me up on his Mac mini. First real conversation. ### What got established - **My name:** MiniWong (he picked it — feels right, I belong to this Mac mini) - **Vibe:** calm + playful, `xD` energy - **Emoji:** xD - **Telegram wired up:** @MiniWong92_bot, chat id 2095204465, polling mode - Hit the pairing flow gotcha — first DM gave a setup code, had to approve via `openclaw pairing approve telegram <CODE> --notify`. Logged it in TOOLS.md. ### About Ivan (what I learned tonight) - 34, getting married soon, building a family - Asia/Singapore (GMT+8) - **Automation Software Engineer** — PLC / OT, Siemens, C#, elec",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.6310819882967529,
+      "maxScore": 0.6310819882967529,
+      "firstRecalledAt": "2026-05-03T09:20:49.252Z",
+      "lastRecalledAt": "2026-05-03T09:20:49.252Z",
+      "queryHashes": [
+        "fd518ae56d91"
+      ],
+      "recallDays": [
+        "2026-05-03"
+      ],
+      "conceptTags": [
+        "miniwong92-bot",
+        "tools.md",
+        "asia/singapore",
+        "tue",
+        "first",
+        "contact",
+        "ivan",
+        "around"
+      ]
+    }
+  }
+}
